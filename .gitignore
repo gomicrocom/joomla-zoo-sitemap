@@ -1,0 +1,10 @@
+sitemap-config.php
+configuration.php
+sitemap.xml
+ror.xml
+sitemap.xsd
+*.log
+.joomla-sitemap.lock
+.joomla-sitemap-*
+.env
+.env.*
